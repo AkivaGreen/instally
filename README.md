@@ -1,4 +1,4 @@
-# App releases
+# Instally
 
 Windows and Android installers for my personal apps, and the small files those
 apps read to find out whether a newer version exists. There is no source code here.
