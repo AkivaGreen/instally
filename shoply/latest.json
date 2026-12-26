@@ -1,15 +1,15 @@
 {
-  "version": "1.11.0",
+  "version": "2.0.0",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/AkivaGreen/instally/releases/download/shoply-v1.11.0/Shoply_1.11.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUNvQ21ZczhvWUpPM1V2TktQcWF5QWxhb3ltQmMzMG9GTi9SRkZTdWNxRHZ5amx1Vks1MHJJcm04UVFwM0tIa0ZYUjZzZUlZbnA2bENpK1FyN085bkpsTlRuWHI0Y2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjIwMjEyCWZpbGU6U2hvcGx5XzEuMTEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xMS4wCkhiTnFoZUs1V2dzY1JXK1JkU2UxYVFZTHdLOVpGQTMvNGZZbHFya3B2SURYNk9jTFo2WkIwRlFzQXRpVVJFa3IyOWxuL2xuemtlME91R2puOGlXQ0N3PT0K"
+      "url": "https://github.com/AkivaGreen/instally/releases/download/shoply-v2.0.0/Shoply_2.0.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUUNvQ21ZczhvWU5hZUI4elRsek1aQUROYjNLWUtLaWN1Y3JZWjdiU2N6eHd0VG5nRnl4OFd2NWJxWUtKYm5HL2NyYXBPUWlab0pHZkFKbTVQN2hySE9jSjdRSXl2VEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjUxNDcxCWZpbGU6U2hvcGx5XzIuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMAo5aEF0ekRqUFRwY3YydjMxUkxhTlAzaHFyYlI3SXJmWTBlVkZtS054eTB2UCt5THVZN2ZSYmtIYTY0U2tYUzBuRjFoanpIN2lvSWJhSnVjcWhXeHJDZz09Cg=="
     }
   },
   "android": {
-    "version": "1.11.0",
-    "versionCode": 1011000,
-    "url": "https://github.com/AkivaGreen/instally/releases/download/shoply-v1.11.0/Shoply_1.11.0_arm64.apk",
-    "sha256": "14938207dfc35e2829a158ce45eac3be7bacd43944a55844ff1eafc0ab4c09b6"
+    "version": "2.0.0",
+    "versionCode": 2000000,
+    "url": "https://github.com/AkivaGreen/instally/releases/download/shoply-v2.0.0/Shoply_2.0.0_arm64.apk",
+    "sha256": "86a434aebf94b47f34a3f4fa7d30ab266d5df4611254a60f66878bbb1a944788"
   }
 }
